@@ -6,9 +6,13 @@
 
 ![](Images/divider.svg)
 
-This repository accompanies a narrative survey of associative and divergent thinking in language and multimodal models. It organizes papers by the task a model faces, how a method changes the alternatives it can explore, and what the experiment actually measures.
+Welcome to the companion repository for **Associative and Divergent Thinking in Large Language Models**! This collection brings together research papers, benchmarks and survey figures on language and multimodal models. Start with the [selected papers](assets/papers.md), find a [benchmark](assets/benchmarks.md) for your task, or download the [full bibliography](assets/references.bib) and use the [search script](scripts/collect-papers.ps1) to extend it.
 
-How many genuinely different solutions can a model find? Ask it for six ways to cool a classroom without electricity. Six variations on shading may all work, yet they cover just one mechanism. Shading, ventilation, and evaporative cooling cover three. An electric fan adds another idea on paper but violates the brief.
+How could you cool a classroom without electricity? Ask a model for six ideas and it might suggest awnings, blinds, curtains and three other ways to block the sun. All six meet the brief, but they draw on a single principle. Another list might include a fan and an air conditioner, both of which need electricity. The right-hand panel shows six workable ideas spanning three mechanisms: shading the windows, moving air through the room and using evaporation to carry heat away.
+
+Moving from “How else could we shade the windows?” to “What else could cool the room?” illustrates **divergent thinking**: exploring a problem in several directions to generate distinct possibilities. To assess that ability here, we can ask how many of the six proposals meet the constraint and how many cooling mechanisms those valid proposals cover.
+
+![Three sets of six classroom cooling ideas. From left to right, six valid ideas cover one mechanism, three valid ideas cover three mechanisms, and six valid ideas cover three mechanisms.](Images/fig01_problem_1127.png)
 
 ## News
 
@@ -17,11 +21,22 @@ How many genuinely different solutions can a model find? Ask it for six ways to 
 
 [Paper index](assets/papers.md) · [Method index](assets/methods.md) · [Benchmark index](assets/benchmarks.md)
 
-[Task families](#task-families) · [Methods and papers](#methods-and-papers) · [Benchmarks](#benchmarks) · [Evaluation and findings](#evaluation-and-findings) · [Applications](#applications) · [Open questions](#open-questions) · [Citation](#citation)
+## Contents
+
+| Section | In this section |
+| --- | --- |
+| [Manuscript resources](#manuscript-resources) | [Figures](assets/figures.md) · [Citation data](assets/papers.json) · [Literature search and statistics](#literature-search-and-statistics) |
+| [Task families](#task-families) | Semantic association, analogical transfer, conceptual combination, open-ended ideation and multi-path problem solving |
+| [Methods and papers](#methods-and-papers) | [Prompt guidance](#prompt-guidance) · [Knowledge retrieval](#knowledge-retrieval) · [Candidate exploration](#candidate-exploration) · [Feedback refinement](#feedback-refinement) · [Model intervention](#model-intervention) |
+| [Benchmarks](#benchmarks) | [Benchmark index](assets/benchmarks.md) · [Evaluation and findings](#evaluation-and-findings) |
+| [Applications](#applications) | Research assistance, creative content, interactive planning and co-creation |
+| [Open questions](#open-questions) | [Contributing](#contributing) · [Citation](#citation) |
 
 ## Manuscript resources
 
 ![How the survey connects tasks, methods, applications and evidence](Images/fig03_1201.png)
+
+*Survey map. Follow the candidate-exploration branch for the five method families, grouped by where each intervenes. The other branches connect those methods to tasks, applications and evaluation evidence.*
 
 [Browse the seven manuscript figures](assets/figures.md) · [Download the cited bibliography](assets/references.bib) · [Explore the citation data](assets/papers.json) · [View counts by year](assets/year-counts.csv)
 
@@ -62,47 +77,57 @@ The five families describe where a method intervenes. A single system can use se
 
 Change the starting point by reframing a brief, eliciting analogies, or decomposing the task. In design ideation, the initial example can itself become a source of fixation.
 
-- [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875) (2026)
-- [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715) (2024)
-- [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html) (2024)
-- [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620) (2024)
+| Paper | Year |
+| --- | ---: |
+| [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875) | 2026 |
+| [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715) | 2024 |
+| [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html) | 2024 |
+| [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620) | 2024 |
 
 ### Knowledge retrieval
 
 Bring in a source, relation, or past attempt that the model can use to develop a different proposal. In scientific ideation, inspect how the retrieved work supports the proposed connection.
 
-- [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/) (2024)
-- [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/) (2025)
-- [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/) (2025)
-- [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) (2025)
+| Paper | Year |
+| --- | ---: |
+| [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/) | 2024 |
+| [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/) | 2025 |
+| [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/) | 2025 |
+| [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) | 2025 |
 
 ### Candidate exploration
 
 Sample complete proposals or branch from intermediate states. Search can uncover alternatives, while pruning and final selection determine which ones survive.
 
-- [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html) (2026)
-- [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html) (2023)
-- [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687) (2023)
-- [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345) (2026)
-- [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465) (2026)
+| Paper | Year |
+| --- | ---: |
+| [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html) | 2026 |
+| [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html) | 2023 |
+| [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687) | 2023 |
+| [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345) | 2026 |
+| [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465) | 2026 |
 
 ### Feedback refinement
 
 Revise a candidate using a critique, a tool result, or another agent’s draft. Evaluating the revised answer and recording discarded alternatives answer different questions.
 
-- [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) (2023)
-- [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html) (2024)
-- [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf) (2025)
-- [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html) (2024)
+| Paper | Year |
+| --- | ---: |
+| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | 2023 |
+| [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html) | 2024 |
+| [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf) | 2025 |
+| [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html) | 2024 |
 
 ### Model intervention
 
 Change the training examples, optimization objective, internal representations, or generation architecture. Strategy coverage and single-answer performance can respond differently to the same intervention.
 
-- [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122) (2025)
-- [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html) (2026)
-- [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) (2026)
-- [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html) (2025)
+| Paper | Year |
+| --- | ---: |
+| [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122) | 2025 |
+| [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html) | 2026 |
+| [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) | 2026 |
+| [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html) | 2025 |
 
 ## Benchmarks
 
@@ -156,6 +181,10 @@ The survey assigns evidence roles to individual experiments. **Target observatio
 - **Repairing or switching.** Which failure signals justify another attempt on the same path, and which warrant exploring a new strategy?
 - **Transfer across tasks and modalities.** Does recognizing a relation in one setting help a model apply it correctly in another?
 - **Decision value of diversity.** Under a fixed budget, when does generating an additional category of candidates improve the final choice?
+
+## Contributing
+
+To suggest a paper or correct an entry, open a pull request with the primary paper link. Identify the relevant task or method and briefly describe what the experiment measures.
 
 ## Citation
 

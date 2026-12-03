@@ -6,9 +6,13 @@
 
 ![](Images/divider.svg)
 
-本仓库配套一篇关于语言模型与多模态模型联想和发散思维的综述。文献围绕三个问题组织：模型面对什么任务？方法如何改变模型可以探索的方案？实验实际测量了什么？
+欢迎来到**大语言模型联想与发散思维综述**的配套仓库！这里汇集了语言模型与多模态模型的研究论文、评测基准和综述图件。你可以从[精选论文](assets/papers.md)入手，按任务查找[评测基准](assets/benchmarks.md)，也可以下载[完整书目](assets/references.bib)，用[检索脚本](scripts/collect-papers.ps1)扩展阅读。
 
-模型能找到多少种真正不同的解法？假设要为教室想出六种不用电的降温方案。六种遮阳设计都可能有效，却只覆盖一种机制。遮阳、通风和蒸发冷却则覆盖三种机制。电风扇看似又添一种思路，却违反了不用电的要求。
+不用电，怎样给一间闷热的教室降温？请模型想六个办法，它也许会列出遮阳篷、百叶窗、窗帘，再给出三种遮阳设计。六个方案都符合要求，却只用到一种原理。另一组答案可能列出电风扇和空调，这两项都需要用电。图中右侧的六个方案都满足约束，而且覆盖了三种机制：遮挡阳光、让空气流通、利用水分蒸发带走热量。
+
+从“还能怎样遮阳”想到“除了遮阳，还能怎样给教室降温”，就是**发散思维**的一个例子：面对同一个问题，沿不同方向探索，提出思路各异的方案。在这个例子里，评价模型的发散思维可以问两个问题：六个方案中有几个满足不用电的要求？这些有效方案覆盖了几种降温机制？
+
+![三组教室降温方案，每组各六项。从左到右，分别为六项有效、覆盖一种机制；三项有效、覆盖三种机制；六项有效、覆盖三种机制。](Images/fig01_problem_1127.png)
 
 ## 动态
 
@@ -17,11 +21,22 @@
 
 [论文索引](assets/papers.md) · [方法索引](assets/methods.md) · [评测基准索引](assets/benchmarks.md)
 
-[任务类型](#任务类型) · [方法与论文](#方法与论文) · [评测基准](#评测基准) · [评估与发现](#评估与发现) · [应用场景](#应用场景) · [开放问题](#开放问题) · [引用方式](#引用方式)
+## 目录
+
+| 章节 | 可直接查阅的内容 |
+| --- | --- |
+| [综述配套资源](#综述配套资源) | [正文图集](assets/figures.md) · [引文数据](assets/papers.json) · [文献检索与统计](#文献检索与统计) |
+| [任务类型](#任务类型) | 语义联想、类比迁移、概念组合、开放构思、多路径问题求解 |
+| [方法与论文](#方法与论文) | [提示引导](#提示引导) · [知识检索](#知识检索) · [候选方案探索](#候选方案探索) · [反馈修订](#反馈修订) · [模型干预](#模型干预) |
+| [评测基准](#评测基准) | [基准索引](assets/benchmarks.md) · [评估与发现](#评估与发现) |
+| [应用场景](#应用场景) | 科研辅助、创意内容生成、交互规划与人机共创 |
+| [开放问题](#开放问题) | [补充文献](#补充文献) · [引用方式](#引用方式) |
 
 ## 综述配套资源
 
 ![任务、方法、应用与实验证据之间的关系](Images/fig03_1201.png)
+
+*综述框架。沿候选方案探索这一分支，可以找到按干预环节划分的五类方法；其余分支展示相关任务、应用场景与评估证据。*
 
 [浏览正文七幅图](assets/figures.md) · [下载参考文献 BibTeX](assets/references.bib) · [查看结构化引文数据](assets/papers.json) · [查看年度统计](assets/year-counts.csv)
 
@@ -62,47 +77,57 @@
 
 通过重新界定问题、引出类比或分解任务，改变构思的起点。在设计任务中，最先看到的示例本身也可能造成思维固着。
 
-- [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875) (2026)
-- [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715) (2024)
-- [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html) (2024)
-- [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620) (2024)
+| 论文 | 年份 |
+| --- | ---: |
+| [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875) | 2026 |
+| [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715) | 2024 |
+| [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html) | 2024 |
+| [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620) | 2024 |
 
 ### 知识检索
 
 引入模型可以借鉴的来源、关系或既往尝试，以形成不同的方案。对于科研构思，还需检查检索到的工作如何支持提案所建立的联系。
 
-- [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/) (2024)
-- [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/) (2025)
-- [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/) (2025)
-- [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) (2025)
+| 论文 | 年份 |
+| --- | ---: |
+| [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/) | 2024 |
+| [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/) | 2025 |
+| [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/) | 2025 |
+| [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) | 2025 |
 
 ### 候选方案探索
 
 模型可以直接采样完整方案，也可以从中间状态分支搜索。搜索发现备选路径，剪枝和最终选择决定哪些路径得以保留。
 
-- [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html) (2026)
-- [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html) (2023)
-- [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687) (2023)
-- [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345) (2026)
-- [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465) (2026)
+| 论文 | 年份 |
+| --- | ---: |
+| [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html) | 2026 |
+| [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html) | 2023 |
+| [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687) | 2023 |
+| [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345) | 2026 |
+| [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465) | 2026 |
 
 ### 反馈修订
 
 利用批评意见、工具结果或其他智能体的草稿修改候选答案。评价修改后的答案可衡量修订效果，记录被舍弃的方案则能追踪探索过程。
 
-- [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) (2023)
-- [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html) (2024)
-- [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf) (2025)
-- [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html) (2024)
+| 论文 | 年份 |
+| --- | ---: |
+| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | 2023 |
+| [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html) | 2024 |
+| [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf) | 2025 |
+| [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html) | 2024 |
 
 ### 模型干预
 
 通过改变训练样本、优化目标、内部表示或生成架构来影响输出。同一项干预对策略覆盖度和单个答案表现的影响可能不同。
 
-- [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122) (2025)
-- [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html) (2026)
-- [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) (2026)
-- [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html) (2025)
+| 论文 | 年份 |
+| --- | ---: |
+| [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122) | 2025 |
+| [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html) | 2026 |
+| [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) | 2026 |
+| [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html) | 2025 |
 
 ## 评测基准
 
@@ -156,6 +181,10 @@
 - **修复还是切换。** 哪些失败信号值得沿原路径再试一次？哪些信号提示应探索新策略？
 - **跨任务与跨模态迁移。** 在一种情境下识别出某种关系，能否帮助模型在另一种情境中正确应用它？
 - **多样性的决策价值。** 在固定预算下，什么情况下多生成一类候选方案能改善最终选择？
+
+## 补充文献
+
+欢迎通过 Pull Request 补充论文或更正条目。请附上论文原始链接，指出对应的任务或方法，并用一句话说明实验评估了什么。
 
 ## 引用方式
 
