@@ -1,5 +1,7 @@
 # Associative and Divergent Thinking in Large Language Models: A Survey
 
+**English** · [简体中文](README.zh-CN.md)
+
 [![Papers](https://img.shields.io/badge/paper_index-37_resources-blue)](assets/papers.md) [![Methods](https://img.shields.io/badge/method_families-5-purple)](assets/methods.md) [![Snapshot](https://img.shields.io/badge/literature_snapshot-2026--11--01-green)](#news)
 
 ![](Images/divider.svg)
