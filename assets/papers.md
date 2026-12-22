@@ -1,43 +1,221 @@
-# Paper and resource index
+# References
 
-All external readings cited in the survey, listed alphabetically by their label in the text.
+[English](../README.md) · [简体中文](../README.zh-CN.md)
 
-- [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html)
-- [ALPS](https://arxiv.org/abs/2608.15979)
-- [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345)
-- [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465)
-- [Blind expert review](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html)
-- [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf)
-- [CARV](https://proceedings.colm.cc/paper_files/paper/2026/hash/557a20663907ed637c2807f608d5bec2-Abstract-Conference.html)
-- [CreativeConnect](https://doi.org/10.1145/3613904.3642794)
-- [CreativeMashup](https://escholarship.org/uc/item/4fj0m0cw)
-- [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html)
-- [CreativityPrism](https://openreview.net/forum?id=3pfsQcEtNC)
-- [CreBench](https://ojs.aaai.org/index.php/AAAI/article/view/39962)
-- [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html)
-- [DAT](https://doi.org/10.1073/pnas.2022340118)
-- [Design fixation study](https://doi.org/10.1145/3613904.3642919)
-- [DRAT](https://doi.org/10.48550/arXiv.2605.13450)
-- [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715)
-- [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687)
-- [GuessBench](https://arxiv.org/abs/2506.00814)
-- [I-RAVEN-X, Camposampiero et al.](https://proceedings.mlr.press/v284/camposampiero25a.html)
-- [I-RAVEN-X, Hersche et al.](https://doi.org/10.1177/29498732261419316)
-- [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875)
-- [KiVA](https://proceedings.iclr.cc/paper_files/paper/2025/file/435cce71b4007699041dfffa4f034079-Paper-Conference.pdf)
-- [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html)
-- [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html)
-- [LiveIdeaBench](https://www.nature.com/articles/s41467-026-70245-1)
-- [LWOW](https://www.nature.com/articles/s41597-025-05156-9)
-- [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/)
-- [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/)
-- [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122)
-- [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html)
-- [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/)
-- [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/)
-- [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620)
-- [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html)
-- [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html)
-- [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html)
+All 182 works appear in the order of the numbered manuscript dated December 22, 2026. The section numbers show every main section that cites a work. Use the reference number to find its citation key in [JSON](papers.json) and its full entry in [BibTeX](references.bib).
 
-[Back to the survey](../README.md)
+**I** Introduction · **II** Foundations and Task Taxonomy · **III** Methods for Increasing the Diversity of Valid Responses · **IV** Benchmarks and Evaluation · **V** Comparative Analysis and Key Findings · **VI** Applications · **VII** Challenges and Future Directions
+
+## I. Introduction
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 1 | [A comprehensive overview of large language models](https://doi.org/10.1145/3744746) | 2025 | I |
+| 2 | [Measuring massive multitask language understanding](https://arxiv.org/abs/2009.03300) | 2020 | I |
+| 3 | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/754d5a526a5ee5a47220664a0eb92751-Abstract-Datasets_and_Benchmarks_Track.html) | 2025 | I, IV, VII |
+| 4 | [Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation](https://arxiv.org/abs/2612.03587) | 2026 | I, III |
+| 5 | [Towards Reasoning in Large Language Models: A Survey](https://doi.org/10.18653/v1/2023.findings-acl.67) | 2023 | I, II |
+| 6 | [Multi-Step Reasoning with Large Language Models, a Survey](https://doi.org/10.1145/3774896) | 2026 | I |
+| 7 | [Large Language Models for Scientific Idea Generation: A Creativity-Centered Survey](https://arxiv.org/abs/2511.07448) | 2026 | I, II |
+| 8 | [A Survey on Large Language Model Hallucination via a Creativity Perspective](https://doi.org/10.48550/arXiv.2402.06647) | 2024 | I |
+| 9 | [On the Creativity of Large Language Models](https://doi.org/10.1007/s00146-024-02127-3) | 2025 | I |
+| 10 | [Creativity in LLM-based Multi-Agent Systems: A Survey](https://doi.org/10.18653/v1/2025.emnlp-main.1403) | 2025 | I, II |
+| 11 | [Evaluation of Large Language Models as Tools, Models, and Partners in Creative Thinking Research: A Selective Narrative Review with the GCA Framework](https://doi.org/10.3390/jintelligence14090218) | 2026 | I, II |
+| 12 | [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html) | 2023 | I, II, III, V |
+
+## II. Foundations and Task Taxonomy
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 13 | [Probing and Inducing Combinational Creativity in Vision-Language Models](https://escholarship.org/uc/item/4fj0m0cw) | 2025 | II, III, IV, V, VI, VII |
+| 14 | [The Associative Basis of the Creative Process](https://doi.org/10.1037/h0048850) | 1962 | II |
+| 15 | [The “LLM World of Words” English Free Association Norms Generated by Large Language Models](https://www.nature.com/articles/s41597-025-05156-9) | 2025 | II, IV, V |
+| 16 | [A Spreading-Activation Theory of Semantic Processing](https://doi.org/10.1037/0033-295X.82.6.407) | 1975 | II |
+| 17 | [Investigating the Structure of Semantic Networks in Low and High Creative Persons](https://doi.org/10.3389/fnhum.2014.00407) | 2014 | II |
+| 18 | [The Nature of Human Intelligence](https://search.worldcat.org/title/204270?tab=details) | 1967 | II |
+| 19 | [Are LLMs Becoming Similarly Creative? Evidence from Three Years of Models](https://arxiv.org/abs/2608.19437) | 2026 | II, IV |
+| 20 | [Has the Creativity of Large-Language Models Peaked? An Analysis of Inter- and Intra-LLM Variability](https://doi.org/10.48550/arXiv.2504.12320) | 2025 | II |
+| 21 | [Divergent Creativity in Humans and Large Language Models](https://doi.org/10.48550/arXiv.2405.13012) | 2024 | II |
+| 22 | [Large Language Models Align with the Human Brain during Creative Thinking](https://proceedings.colm.cc/paper_files/paper/2026/hash/611252d40f23c8b57a8bc9ffb577419b-Abstract-Conference.html) | 2026 | II |
+| 23 | [Best Humans Still Outperform Artificial Intelligence in a Creative Divergent Thinking Task](https://doi.org/10.1038/s41598-023-40858-3) | 2023 | II |
+| 24 | [Author Correction: Best Humans Still Outperform Artificial Intelligence in a Creative Divergent Thinking Task](https://doi.org/10.1038/s41598-024-54745-y) | 2024 | II |
+| 25 | [The Standard Definition of Creativity](https://doi.org/10.1080/10400419.2012.650092) | 2012 | II |
+| 26 | [Creativity and Artificial Intelligence](https://doi.org/10.1016/S0004-3702%2898%2900055-1) | 1998 | II |
+| 27 | [Modern Methods in Associative Memory](https://arxiv.org/abs/2507.06211) | 2025 | II |
+| 28 | [Naming Unrelated Words Predicts Creativity](https://doi.org/10.1073/pnas.2022340118) | 2021 | II, IV |
+| 29 | [Assessing the Creativity of Large Language Models: Testing, Limits, and New Frontiers](https://doi.org/10.48550/arXiv.2605.13450) | 2026 | II, IV |
+| 30 | [Beyond Divergent Creativity: A Human-Based Evaluation of Creativity in Large Language Models](https://aclanthology.org/2026.findings-eacl.138/) | 2026 | II, IV |
+| 31 | [Structure-Mapping: A Theoretical Framework for Analogy](https://doi.org/10.1207/s15516709cog0702_3) | 1983 | II |
+| 32 | [Schema induction and analogical transfer](https://doi.org/10.1016/0010-0285%2883%2990002-6) | 1983 | II |
+| 33 | [KiVA: Kid-inspired Visual Analogies for Testing Large Multimodal Models](https://proceedings.iclr.cc/paper_files/paper/2025/file/435cce71b4007699041dfffa4f034079-Paper-Conference.pdf) | 2025 | II, IV, V, VII |
+| 34 | [CARV: A Diagnostic Benchmark for Compositional Analogical Reasoning in Multimodal LLMs](https://proceedings.colm.cc/paper_files/paper/2026/hash/557a20663907ed637c2807f608d5bec2-Abstract-Conference.html) | 2026 | II, IV, V, VII |
+| 35 | [Emergent Analogical Reasoning in Large Language Models](https://doi.org/10.1038/s41562-023-01659-w) | 2023 | II |
+| 36 | [Using Counterfactual Tasks to Evaluate the Generality of Analogical Reasoning in Large Language Models](https://escholarship.org/uc/item/58d9s666) | 2024 | II |
+| 37 | [TAKE 85: Testing Audiovisual filmmaKer's intEnt across 85 Hours of Film](https://arxiv.org/abs/2608.30068) | 2026 | II |
+| 38 | [ConceptLab: Creative Concept Generation using VLM-Guided Diffusion Prior Constraints](https://doi.org/10.1145/3659578) | 2024 | II |
+| 39 | [Vibe Spaces for Creatively Connecting and Expressing Visual Concepts](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Vibe_Spaces_for_Creatively_Connecting_and_Expressing_Visual_Concepts_CVPR_2026_paper.pdf) | 2026 | II, IV |
+| 40 | [IDEAFix: Evaluation Framework for Creative Defixation Prompting in LLMs](https://doi.org/10.48550/arXiv.2606.00875) | 2026 | II, III, IV |
+| 41 | [Evaluating LLMs' divergent thinking capabilities for scientific idea generation with minimal context](https://www.nature.com/articles/s41467-026-70245-1) | 2026 | II, IV, V, VI, VII |
+| 42 | [Graph of Thoughts: Solving Elaborate Problems with Large Language Models](https://arxiv.org/abs/2308.09687) | 2023 | II, III |
+| 43 | [ALPS: Measuring Valid Creativity in Large Language Models with Mathematical Construction](https://arxiv.org/abs/2608.15979) | 2026 | II, III, IV, V |
+| 44 | [Beyond One Path: Evaluating and Enhancing Divergent Thinking in Interactive LLM Agents](https://arxiv.org/abs/2605.28465) | 2026 | II, III, IV, V, VI, VII |
+| 45 | [Reasoning Path Divergence: A New Metric and Curation Strategy to Unlock LLM Diverse Thinking](https://doi.org/10.48550/arXiv.2510.26122) | 2025 | II, III, IV, V, VII |
+| 46 | [Answer Probing-Guided Search for Diverse Solution Exploration of LLMs](https://arxiv.org/abs/2608.30345) | 2026 | II, III, IV, V, VII |
+| 47 | [ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models](https://aclanthology.org/2025.naacl-long.342/) | 2025 | II, III, V, VI, VII |
+
+## III. Methods for Increasing the Diversity of Valid Responses
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 48 | [Enhancing Creativity in Large Language Models through Associative Thinking Strategies](https://doi.org/10.48550/arXiv.2405.06715) | 2024 | III |
+| 49 | [Large Language Models as Analogical Reasoners](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4990dad2c1696224de42573d0222554a-Abstract-Conference.html) | 2024 | III |
+| 50 | [Algorithm of Thoughts: Enhancing Exploration of Ideas in Large Language Models](https://proceedings.mlr.press/v235/sel24a.html) | 2024 | III |
+| 51 | [Self-Discover: Large Language Models Self-Compose Reasoning Structures](https://arxiv.org/abs/2402.03620) | 2024 | III |
+| 52 | [Dense Passage Retrieval for Open-Domain Question Answering](https://aclanthology.org/2020.emnlp-main.550/) | 2020 | III |
+| 53 | [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html) | 2020 | III |
+| 54 | [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](https://aclanthology.org/2021.eacl-main.74/) | 2021 | III |
+| 55 | [MIR: Methodology Inspiration Retrieval for Scientific Research Problems](https://aclanthology.org/2025.acl-long.1390/) | 2025 | III |
+| 56 | [MOOSE-Chem: Large Language Models for Rediscovering Unseen Chemistry Scientific Hypotheses](https://proceedings.iclr.cc/paper_files/paper/2025/hash/51fd9a7d1706023cb9f8210cc6ac357c-Abstract-Conference.html) | 2025 | III |
+| 57 | [Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea94957d81b1c1caf87ef5319fa6b467-Abstract-Conference.html) | 2025 | III, IV, VI |
+| 58 | [CHIMERA: A Knowledge Base of Scientific Idea Recombinations for Research Analysis and Ideation](https://aclanthology.org/2026.acl-long.85/) | 2026 | III |
+| 59 | [SciMon: Scientific Inspiration Machines Optimized for Novelty](https://aclanthology.org/2024.acl-long.18/) | 2024 | III, IV, V, VI |
+| 60 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html) | 2023 | III, VII |
+| 61 | [Dual-Grained Agent Memory and Shapley Context Attribution for Multimodal Agentic Learner](https://arxiv.org/abs/2608.23268) | 2026 | III |
+| 62 | [NOVA: An Iterative Planning Framework for Enhancing Scientific Innovation with Large Language Models](https://aclanthology.org/2025.findings-acl.1099/) | 2025 | III, VI |
+| 63 | [The Effect of Sampling Temperature on Problem Solving in Large Language Models](https://aclanthology.org/2024.findings-emnlp.432/) | 2024 | III, V |
+| 64 | [The Curious Case of Neural Text Degeneration](https://openreview.net/forum?id=rygGQyrFvH) | 2020 | III |
+| 65 | [Locally Typical Sampling](https://aclanthology.org/2023.tacl-1.7/) | 2023 | III |
+| 66 | [Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs](https://proceedings.iclr.cc/paper_files/paper/2025/hash/afa5f124e36bed5cc2125067005d43f5-Abstract-Conference.html) | 2025 | III |
+| 67 | [Turning Down the Heat: A Critical Analysis of Min-p Sampling in Language Models](https://arxiv.org/abs/2506.13681) | 2025 | III |
+| 68 | [Contrastive Decoding: Open-ended Text Generation as Optimization](https://aclanthology.org/2023.acl-long.687/) | 2023 | III |
+| 69 | [Diverse Beam Search: Decoding Diverse Solutions from Neural Sequence Models](https://arxiv.org/abs/1610.02424) | 2016 | III, V |
+| 70 | [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](https://proceedings.mlr.press/v306/zhang26hy.html) | 2026 | III, IV, V, VII |
+| 71 | [String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8fcc228e94aa7e4773a27c6c2d886243-Abstract-Conference.html) | 2026 | III |
+| 72 | [Roll the Dice & Look before You Leap: Going beyond the Creative Limits of Next-Token Prediction](https://proceedings.mlr.press/v267/nagarajan25a.html) | 2025 | III, V |
+| 73 | [GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea9cfce070cebac95fec35f35b298e30-Abstract-Conference.html) | 2026 | III, V |
+| 74 | [CADS: Unleashing the Diversity of Diffusion Models through Condition-Annealed Sampling](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6769bfdeb7313ded45714aabf759adfe-Abstract-Conference.html) | 2024 | III |
+| 75 | [Particle Guidance: Non-I.I.D. Diverse Sampling with Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/612a7948f3294a02a63d970566ca8536-Abstract-Conference.html) | 2024 | III |
+| 76 | [Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models](https://proceedings.mlr.press/v235/zhou24r.html) | 2024 | III, VI |
+| 77 | [Global-Local Tree Search in VLMs for 3D Indoor Scene Generation](https://doi.org/10.1109/CVPR52734.2025.00839) | 2025 | III |
+| 78 | [Mathematical discoveries from program search with large language models](https://www.nature.com/articles/s41586-023-06924-6) | 2024 | III |
+| 79 | [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://proceedings.mlr.press/v235/liu24bs.html) | 2024 | III |
+| 80 | [Abandoning Objectives: Evolution Through the Search for Novelty Alone](https://doi.org/10.1162/EVCO_a_00025) | 2011 | III |
+| 81 | [Illuminating Search Spaces by Mapping Elites](https://arxiv.org/abs/1504.04909) | 2015 | III |
+| 82 | [Evolution Through Large Models](https://doi.org/10.1007/978-981-99-3814-8_11) | 2023 | III |
+| 83 | [Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization](https://proceedings.mlr.press/v235/ding24h.html) | 2024 | III |
+| 84 | [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | 2023 | III |
+| 85 | [Chain-of-Verification Reduces Hallucination in Large Language Models](https://aclanthology.org/2024.findings-acl.212/) | 2024 | III |
+| 86 | [Large Language Models Cannot Self-Correct Reasoning Yet](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html) | 2024 | III |
+| 87 | [DIVE: Unlocking Self-Improvement in Frozen Language Models Through Diversity-Driven Skill Evolution](https://arxiv.org/abs/2608.12486) | 2026 | III |
+| 88 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | 2023 | III |
+| 89 | [CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing](https://proceedings.iclr.cc/paper_files/paper/2024/hash/fef126561bbf9d4467dbb8d27334b8fe-Abstract-Conference.html) | 2024 | III |
+| 90 | [Training Verifiers to Solve Math Word Problems](https://arxiv.org/abs/2110.14168) | 2021 | III |
+| 91 | [Let's Verify Step by Step](https://proceedings.iclr.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html) | 2024 | III |
+| 92 | [Think, Look, and Revise: Inconsistency-Aware Visual Self-Correction in MLLMs](https://arxiv.org/abs/2608.29374) | 2026 | III |
+| 93 | [Efficient Thought Space Exploration Through Strategic Intervention](https://ojs.aaai.org/index.php/AAAI/article/view/40459) | 2026 | III |
+| 94 | [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](https://aclanthology.org/2024.emnlp-main.992/) | 2024 | III |
+| 95 | [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/pdf/d67d70de207899a21f78262107dd3b5ec2d940b6.pdf) | 2025 | III |
+| 96 | [Voting or Consensus? Decision-Making in Multi-Agent Debate](https://aclanthology.org/2025.findings-acl.606/) | 2025 | III |
+| 97 | [STaR: Bootstrapping Reasoning With Reasoning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html) | 2022 | III |
+| 98 | [PRISM: Promoting Sampling Diversity of Large Language Models with Implicit Stochastic Modulation](https://aclanthology.org/2026.findings-emnlp.748/) | 2026 | III |
+| 99 | [Dual-Phase LLM Reasoning: Self-Evolved Mathematical Frameworks](https://arxiv.org/abs/2601.05616) | 2026 | III |
+| 100 | [Fine-Tuning on Diverse Reasoning Chains Drives Within-Inference CoT Refinement in LLMs](https://aclanthology.org/2025.acl-long.191/) | 2025 | III |
+| 101 | [ChainPrune: Evaluating and Reducing Redundancy in Long Chain-of-Thought Reasoning](https://arxiv.org/abs/2608.21860) | 2026 | III |
+| 102 | [All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html) | 2026 | III, IV, V |
+| 103 | [Back to Basics: Revisiting Exploration in Reinforcement Learning for LLM Reasoning via Generative Probabilities](https://arxiv.org/abs/2602.05281) | 2026 | III, V, VII |
+| 104 | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://www.nature.com/articles/s41586-025-09422-z) | 2025 | III |
+| 105 | [When RL Suppresses Its Own Vocabulary: Recovering Reasoning Diversity in Puzzle-to-Math Transfer](https://arxiv.org/abs/2605.29190) | 2026 | III |
+| 106 | [Understanding the Effects of RLHF on LLM Generalisation and Diversity](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5a68d05006d5b05dd9463dd9c0219db0-Abstract-Conference.html) | 2024 | III, VII |
+| 107 | [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/537d5aa768c2d534016a4d06f87bc8fb-Abstract-Conference.html) | 2025 | III, VII |
+| 108 | [Context-Aware Intrinsic Reward for LLM Exploration](https://arxiv.org/abs/2612.16560) | 2026 | III |
+| 109 | [Token-level Direct Preference Optimization](https://proceedings.mlr.press/v235/zeng24c.html) | 2024 | III |
+| 110 | [What Matters in Data for DPO?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f37b8fbd43303106dd141a602838ad5-Abstract-Conference.html) | 2025 | III |
+| 111 | [Diverse Preference Optimization](https://arxiv.org/abs/2501.18101) | 2025 | III |
+| 112 | [Diverse, not Short: A Length-Controlled Data Selection Strategy for Improving Response Diversity of Language Models](https://aclanthology.org/2025.emnlp-main.1721/) | 2025 | III |
+| 113 | [The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models](https://ojs.aaai.org/index.php/AAAI/article/view/40414) | 2026 | III, V |
+| 114 | [Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering](https://arxiv.org/abs/2601.22010) | 2026 | III, V |
+| 115 | [CreativityNeuro: Steering Language Model Weights to Improve Divergent Thinking and Reduce Mode Collapse](https://proceedings.colm.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) | 2026 | III, V |
+| 116 | [CreativeBench: Benchmarking and Enhancing Machine Creativity via Self-Evolving Challenges](https://aclanthology.org/2026.findings-acl.1546/) | 2026 | III |
+| 117 | [Large Language Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/48b383b24230e0e6e649d9c98dae4d8c-Abstract-Conference.html) | 2025 | III |
+| 118 | [Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/dffd1c523512e557f4e75e8309049213-Abstract-Conference.html) | 2025 | III |
+| 119 | [Think before You Speak: Training Language Models with Pause Tokens](https://proceedings.iclr.cc/paper_files/paper/2024/hash/76917808731dae9e6d62c2a7a6afb542-Abstract-Conference.html) | 2024 | III |
+| 120 | [Quiet-STaR: Language Models Can Teach Themselves to Think before Speaking](https://openreview.net/forum?id=oRXPiSOGH9) | 2024 | III |
+| 121 | [Training Large Language Models to Reason in a Continuous Latent Space](https://openreview.net/forum?id=Itxz7S4Ip3) | 2025 | III |
+| 122 | [Soft Thinking: Unlocking the Reasoning Potential of LLMs in Continuous Concept Space](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f7396d1c54d51416958d63e285377103-Abstract-Conference.html) | 2025 | III |
+| 123 | [Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171) | 2023 | III |
+| 124 | [Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b623663fd9b874366f3ce019fdfdd44-Abstract-Conference.html) | 2025 | III |
+| 125 | [Beyond What Meets the Eye: Unveiling Situational Illusions for Multimodal Large Language Models](https://arxiv.org/abs/2608.22232) | 2026 | III |
+| 126 | [SAFE-G: Structure-aware Faithful Evidence-guided Generation for Knowledge-based Visual Question Answering](https://arxiv.org/abs/2608.21796) | 2026 | III |
+| 127 | [Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Machine_Mental_Imagery_Empower_Multimodal_Reasoning_with_Latent_Visual_Tokens_CVPR_2026_paper.html) | 2026 | III |
+| 128 | [Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning](https://arxiv.org/abs/2608.15869) | 2026 | III |
+
+## IV. Benchmarks and Evaluation
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 129 | [Measuring Mathematical Problem Solving With the MATH Dataset](https://arxiv.org/abs/2103.03874) | 2021 | IV |
+| 130 | [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) | 2021 | IV |
+| 131 | [NoveltyBench: Evaluating Language Models for Humanlike Diversity](https://proceedings.colm.cc/paper_files/paper/2025/hash/a6a066fb44f2fe0d36cf740c873b8890-Abstract-Conference.html) | 2025 | IV |
+| 132 | [VASR: Visual Analogies of Situation Recognition](https://ojs.aaai.org/index.php/AAAI/article/view/25096) | 2023 | IV |
+| 133 | [Can Large Reasoning Models Do Analogical Reasoning under Perceptual Uncertainty?](https://proceedings.mlr.press/v284/camposampiero25a.html) | 2025 | IV, V |
+| 134 | [Towards Learning to Reason: Comparing LLMs With Neuro-Symbolic on Arithmetic Relations in Abstract Reasoning](https://doi.org/10.1177/29498732261419316) | 2026 | IV |
+| 135 | [GuessBench: Sensemaking Multimodal Creativity in the Wild](https://arxiv.org/abs/2506.00814) | 2025 | IV, V |
+| 136 | [CreativityPrism: A Cross-Domain Evaluation Framework for Large Language Model Creativity](https://openreview.net/forum?id=3pfsQcEtNC) | 2026 | IV |
+| 137 | [Coverage-Based Rarefaction and Extrapolation: Standardizing Samples by Completeness Rather than Size](https://doi.org/10.1890/11-1952.1) | 2012 | IV |
+| 138 | [Automated Creativity Evaluation of Language Models Across Open-Ended Tasks](https://aclanthology.org/2026.acl-long.1061/) | 2026 | IV |
+| 139 | [Evaluating Text Creativity across Diverse Domains: A Dataset and Large Language Model Evaluator](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3848fef259495bfd04d60cdc5c1b4db7-Abstract-Conference.html) | 2026 | IV |
+| 140 | [InnoGym: Benchmarking the Innovation Potential of AI Agents](https://proceedings.iclr.cc/paper_files/paper/2026/hash/743514dfa1ef705f378424bd1effb57b-Abstract-Conference.html) | 2026 | IV |
+| 141 | [Death of the Novel(ty): Beyond N-Gram Novelty as a Metric for Textual Creativity](https://proceedings.iclr.cc/paper_files/paper/2026/file/a598c3f68457e7af25642ed9ee8c8c3d-Paper-Conference.pdf) | 2026 | IV |
+| 142 | [Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/) | 2026 | IV |
+| 143 | [Diversity and Evenness: A Unifying Notation and Its Consequences](https://doi.org/10.2307/1934352) | 1973 | IV |
+| 144 | [Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation](https://openreview.net/forum?id=VD-AYtP0dve) | 2023 | IV |
+| 145 | [Evaluating the Evaluation of Diversity in Natural Language Generation](https://doi.org/10.18653/v1/2021.eacl-main.25) | 2021 | IV |
+| 146 | [Benchmarking Linguistic Diversity of Large Language Models](https://aclanthology.org/2025.tacl-1.69/) | 2025 | IV |
+| 147 | [Reliable Fidelity and Diversity Metrics for Generative Models](https://proceedings.mlr.press/v119/naeem20a) | 2020 | IV |
+| 148 | [A Diversity-Promoting Objective Function for Neural Conversation Models](https://aclanthology.org/N16-1014/) | 2016 | IV |
+| 149 | [MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://proceedings.neurips.cc/paper/2021/hash/260c2432a0eecc28ce03c10dadc078a4-Abstract.html) | 2021 | IV |
+| 150 | [CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product](https://ojs.aaai.org/index.php/AAAI/article/view/39962) | 2026 | IV, VI |
+| 151 | [Stable Diffusion Models Reveal a Persisting Human--AI Gap in Visual Creativity](https://doi.org/10.1002/advs.202524142) | 2026 | IV, VI, VII |
+| 152 | [Bleu: a Method for Automatic Evaluation of Machine Translation](https://aclanthology.org/P02-1040/) | 2002 | IV |
+| 153 | [ROUGE: A Package for Automatic Evaluation of Summaries](https://aclanthology.org/W04-1013/) | 2004 | IV |
+| 154 | [BERTScore: Evaluating Text Generation with BERT](https://arxiv.org/abs/1904.09675) | 2019 | IV |
+| 155 | [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704/) | 2020 | IV |
+| 156 | [SummEval: Re-evaluating Summarization Evaluation](https://aclanthology.org/2021.tacl-1.24/) | 2021 | IV |
+| 157 | [G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment](https://aclanthology.org/2023.emnlp-main.153/) | 2023 | IV |
+| 158 | [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html) | 2023 | IV |
+| 159 | [Do LLMs Agree on the Creativity Evaluation of Alternative Uses?](https://computationalcreativity.net/iccc25/wp-content/uploads/papers/iccc25-rabeyah2025do.pdf) | 2025 | IV |
+| 160 | [Why Large Language Models and Humans Converge and Diverge in Evaluating Creativity](https://arxiv.org/abs/2607.22218) | 2026 | IV |
+
+## V. Comparative Analysis and Key Findings
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 161 | [Chain of Ideas: Revolutionizing Research via Novel Idea Development with LLM Agents](https://aclanthology.org/2025.findings-emnlp.477/) | 2025 | V |
+| 162 | [AI-Researcher: Autonomous Scientific Innovation](https://arxiv.org/abs/2505.18705) | 2025 | V |
+| 163 | [Many Heads Are Better Than One: Improved Scientific Idea Generation by a LLM-Based Multi-Agent System](https://aclanthology.org/2025.acl-long.1368/) | 2025 | V |
+| 164 | [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) | 2024 | V |
+| 165 | [Agent Laboratory: Using LLM Agents as Research Assistants](https://arxiv.org/abs/2501.04227) | 2025 | V |
+| 166 | [The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](https://arxiv.org/abs/2504.08066) | 2025 | V |
+| 167 | [AlphaIdeaBench: Benchmarking Automated Research Idea Generation under Feasibility Constraints with Peer Review Alignment](https://arxiv.org/abs/2610.33644) | 2026 | V |
+| 168 | [How Much Backtracking is Enough? Exploring the Interplay of SFT and RL in Enhancing LLM Reasoning](https://arxiv.org/abs/2505.24273) | 2025 | V |
+| 169 | [Semantic-guided Diverse Decoding for Large Language Model](https://arxiv.org/abs/2506.23601) | 2025 | V |
+| 170 | [Benchmarking LLMs for Unit Test Generation from Real-World Functions](https://arxiv.org/abs/2508.00408) | 2025 | V |
+| 171 | [TestEval: Benchmarking Large Language Models for Test Case Generation](https://aclanthology.org/2025.findings-naacl.197/) | 2025 | V |
+| 172 | [LlaSMol: Advancing Large Language Models for Chemistry with a Large-Scale, Comprehensive, High-Quality Instruction Tuning Dataset](https://arxiv.org/abs/2402.09391) | 2024 | V |
+| 173 | [Extraction of organic chemistry grammar from unsupervised learning of chemical reactions](https://doi.org/10.1126/sciadv.abe4166) | 2021 | V |
+| 174 | [How Much Space Has Been Explored? Measuring the Chemical Space Covered by Databases and Machine-Generated Molecules](https://openreview.net/forum?id=Yo06F8kfMa1) | 2023 | V |
+
+## VI. Applications
+
+| No. | Work | Year | Cited in |
+| ---: | --- | ---: | --- |
+| 175 | [The Effects of Generative AI on Design Fixation and Divergent Thinking](https://doi.org/10.1145/3613904.3642919) | 2024 | VI |
+| 176 | [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://www.science.org/doi/abs/10.1126/sciadv.adn5290) | 2024 | VI |
+| 177 | [Does Writing with Language Models Reduce Content Diversity?](https://proceedings.iclr.cc/paper_files/paper/2024/hash/02dec8877fb7c6aa9a79f81661baca7c-Abstract-Conference.html) | 2024 | VI |
+| 178 | [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://proceedings.mlr.press/v205/huang23c.html) | 2023 | VI |
+| 179 | [CreativeConnect: Supporting Reference Recombination for Graphic Design Ideation with Generative AI](https://doi.org/10.1145/3613904.3642794) | 2024 | VI |
+| 180 | [Reviving Reflection-in-Action: Instilling Designerly Thinking in AI-Supported Ideation through Multimodal Prompting](https://doi.org/10.1145/3803784.3807524) | 2026 | VI |
+| 181 | [JarvisHub: An Open Harness for Canvas-Native Multimodal Creative Agents](https://arxiv.org/abs/2607.23588) | 2026 | VI |
+| 182 | [Which Contributions Deserve Credit? Perceptions of Attribution in Human-AI Co-Creation](https://doi.org/10.1145/3706598.3713522) | 2025 | VI |
+
+[English](../README.md) · [简体中文](../README.zh-CN.md)
